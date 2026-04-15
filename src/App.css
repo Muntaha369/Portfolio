@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+@theme {
+  /* Custom Colors */
+  --color-rich-black: #0a0908;
+  --color-bistre: #151311;
+  --color-walnut: #2a2520;
+  --color-bronze: #6b4423;
+  --color-gold: #c9a227;
+  --color-champagne: #f0eadd;
+
+  /* Custom Fonts */
+  --font-display: "Cormorant Garamond", serif;
+  --font-body: "Inter", sans-serif;
+}
